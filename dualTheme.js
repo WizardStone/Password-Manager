@@ -13,11 +13,11 @@ themeButton.addEventListener("click",function() {
     //password username
     document.getElementById("username").style.backgroundColor = "rgb(10,10,10)";
     document.getElementById("username").style.color = "rgb(255,255,255)";
-    document.getElementById("username").style.border = "1px solid rgb(0,0,0)";
+    document.getElementById("username").style.borderColor = "rgb(0,0,0)";
     //password input
     document.getElementById("password").style.backgroundColor = "rgb(10,10,10)";
     document.getElementById("password").style.color = "rgb(255,255,255)";
-    document.getElementById("password").style.border = "1px solid rgb(255,255,255)";
+    document.getElementById("password").style.borderColor = "rgb(255,255,255)";
     //add-new-password button
     document.getElementById("add-new-password").style.backgroundColor = "rgb(10,10,10)";
     document.getElementById("add-new-password").style.color = "rgb(255,255,255)";
@@ -38,11 +38,11 @@ themeButton.addEventListener("click",function() {
     //password username
     document.getElementById("username").style.backgroundColor = "rgb(255,255,255)";
     document.getElementById("username").style.color = "rgb(0,0,0)";
-    document.getElementById("username").style.border = "1px solid rgb(255,255,255)";
+    document.getElementById("username").style.borderColor = "rgb(255,255,255)";
     //password input
     document.getElementById("password").style.backgroundColor = "rgb(255,255,255)";
     document.getElementById("password").style.color = "rgb(0,0,0)";
-    document.getElementById("password").style.border = "1px solid rgb(0,0,0)";
+    document.getElementById("password").style.borderColor = "rgb(0,0,0)";
     //add-new-password button
     document.getElementById("add-new-password").style.backgroundColor = "rgb(255,255,255)";
     document.getElementById("add-new-password").style.color = "rgb(0,0,0)";
