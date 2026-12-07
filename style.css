@@ -15,6 +15,13 @@ html {
         font-size: 20px;
     }
 
+    #site {
+        font-family: 'Courier New', Courier, monospace;
+        height: 50px;
+        width: 250px;
+        font-size: 20px;
+    }
+
     #password {
         font-family: 'Courier New', Courier, monospace;
         height: 50px;
